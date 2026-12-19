@@ -5,6 +5,12 @@ __pycache__/
 
 # C extensions
 *.so
+# Ignore all CSV files
+*.csv
+
+# Make sure archives are NOT ignored
+!*.zip
+!*.rar
 
 # Distribution / packaging
 .Python
